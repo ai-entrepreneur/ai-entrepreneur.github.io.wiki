@@ -1,0 +1,1 @@
+Welcome to the ai-entrepreneur.github.io wiki!
